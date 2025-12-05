@@ -25,8 +25,17 @@
                     <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop" alt="Article Thumbnail" class="thumbnail-img">
                 </div>
                 <video id="intro-video" class="bg-video" playsinline muted>
-                    <!-- サンプル動画: Googleのサンプルを使用 -->
+                    <!-- 
+                        ▼動画を差し替える場合の手順▼
+                        1. 使用したい動画ファイル（MP4形式推奨）をこのフォルダに置きます。
+                        2. ファイル名を「movie-top.mp4」に変更してください。
+                        3. 下記の src="..." の部分を書き換えるか、コメントアウトを外して有効にしてください。
+                    -->
+                    <source src="movie-top.mp4" type="video/mp4">
+                    
+                    <!-- 現在のサンプル動画
                     <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                    -->
                 </video>
             </div>
             <div class="scroll-indicator">Scroll ↓</div>
@@ -81,7 +90,14 @@
         <section class="page video-section" id="section-5">
             <div class="video-container">
                 <video class="bg-video" autoplay muted loop playsinline>
-                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4">
+                    <!-- 
+                        ▼2つ目の動画を差し替える場合▼
+                        1. ファイル名を「movie-insert.mp4」に変更してフォルダに置いてください。
+                        2. 下記のコメントアウトを外して有効にしてください。
+                    -->
+                    <source src="movie-insert.mp4" type="video/mp4">
+
+                    <!-- <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4"> -->
                 </video>
                 <div class="video-overlay-text">
                     <h3>03. 映像による表現</h3>
