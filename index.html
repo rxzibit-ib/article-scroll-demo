@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>記事詳細デモ - スクロール体験</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="scroll-container">
+        <!-- Section 1: Thumbnail / Intro Video -->
+        <section class="page" id="section-1">
+            <div class="video-container">
+                <div class="thumbnail-overlay" id="thumbnail-overlay">
+                    <div class="thumbnail-content">
+                        <h1>新しいWeb体験の提案</h1>
+                        <p>スクロールして物語を進めましょう</p>
+                        <button id="play-btn" class="play-button">
+                            <span class="play-icon">▶</span> 記事を読む
+                        </button>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop" alt="Article Thumbnail" class="thumbnail-img">
+                </div>
+                <video id="intro-video" class="bg-video" playsinline muted>
+                    <!-- サンプル動画: Googleのサンプルを使用 -->
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="scroll-indicator">Scroll ↓</div>
+        </section>
+
+        <!-- Section 2: Index -->
+        <section class="page" id="section-2">
+            <div class="content-wrapper text-content">
+                <div class="inner-content">
+                    <h2>INDEX</h2>
+                    <ul class="index-list">
+                        <li><a href="#section-3">01. 新しいパラダイム</a></li>
+                        <li><a href="#section-4">02. 没入感のデザイン</a></li>
+                        <li><a href="#section-5">03. 映像による表現</a></li>
+                        <li><a href="#section-6">04. テクノロジーの融合</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Paragraph 1 -->
+        <section class="page" id="section-3">
+            <div class="content-wrapper text-content">
+                <div class="inner-content">
+                    <span class="chapter-number">01</span>
+                    <h3>新しいパラダイム</h3>
+                    <p>
+                        従来のWeb記事は、長いテキストを縦にスクロールして読む形式が一般的でした。<br>
+                        しかし、ユーザーの集中力は短くなり、より直感的でリッチな体験が求められています。<br>
+                        1画面ごとに情報を区切り、リズムよく提示することで、読者の興味を持続させることができます。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Paragraph 2 -->
+        <section class="page" id="section-4">
+            <div class="content-wrapper text-content">
+                <div class="inner-content">
+                    <span class="chapter-number">02</span>
+                    <h3>没入感のデザイン</h3>
+                    <p>
+                        画面全体を使ったレイアウトは、スマートフォンでの閲覧に最適化されています。<br>
+                        余計な情報を排除し、目の前のコンテンツだけに集中できる環境を作ります。<br>
+                        テキスト、画像、そして動画を効果的に織り交ぜることで、記事全体がひとつの作品のような没入感を生み出します。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Video 2 -->
+        <section class="page video-section" id="section-5">
+            <div class="video-container">
+                <video class="bg-video" autoplay muted loop playsinline>
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay-text">
+                    <h3>03. 映像による表現</h3>
+                    <p>言葉だけでは伝えきれない空気感を。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Paragraph 3 -->
+        <section class="page" id="section-6">
+            <div class="content-wrapper text-content">
+                <div class="inner-content">
+                    <span class="chapter-number">04</span>
+                    <h3>テクノロジーの融合</h3>
+                    <p>
+                        最新のWeb標準技術を使用することで、特別なアプリをインストールすることなく、<br>
+                        ブラウザだけでネイティブアプリのような滑らかな挙動を実現します。<br>
+                        これが、次世代のオウンドメディアにおけるスタンダードとなるでしょう。
+                    </p>
+                    <div class="footer-actions">
+                        <button class="action-btn">記事をシェアする</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
